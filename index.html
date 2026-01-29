@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <title>NorthPeak Supply – Streetwear & Sneakers</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NorthPeak Supply</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,223 +12,135 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <div class="logo-wrap">
-        <!-- Replace src with your actual logo file name if different -->
-        <img src="northpeak-logo.png" alt="NorthPeak Supply Logo" class="logo">
-        <span class="brand-text">NorthPeak Supply</span>
+      <div class="brand">
+        <span class="brand-mark">NP</span>
+        <span class="brand-name">NorthPeak Supply</span>
       </div>
-
-      <nav class="main-nav">
-        <button class="nav-toggle" aria-label="Toggle navigation">
-          ☰
-        </button>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
         <ul class="nav-links">
           <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#how">How It Works</a></li>
-          <li><a href="#drops">Latest Drops</a></li>
+          <li><a href="#drops">Latest Drop</a></li>
+          <li><a href="#payments">Payments</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section id="home" class="hero">
-    <div class="container hero-inner">
-      <div class="hero-text">
-        <h1>Smart Clothing & Sneaker Deals From The North.</h1>
-        <p>
-          NorthPeak Supply is your trusted source for curated streetwear, sneakers,
-          and everyday essentials — resold at honest prices with fast, secure pickup
-          options in Toronto and beyond.
-        </p>
-        <div class="hero-actions">
-          <a href="#drops" class="btn btn-primary">View Latest Drops</a>
-          <a href="#contact" class="btn btn-outline">Work With Us</a>
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Smart Clothing & Sneaker Deals From The North.</h1>
+          <p>NorthPeak Supply is a curated resale service for streetwear and sneakers – verified pairs, fair prices, and smooth pick‑ups in Toronto.</p>
+          <div class="hero-actions">
+            <a href="#drops" class="btn btn-primary">See the Latest Drop</a>
+            <a href="https://instagram.com/Northpeaksupply" target="_blank" class="btn btn-outline">DM @Northpeaksupply</a>
+          </div>
+          <ul class="hero-bullets">
+            <li>✅ Authenticated products only</li>
+            <li>✅ Honest pricing in CAD</li>
+            <li>✅ Local e‑Transfer + PayPal</li>
+          </ul>
         </div>
-        <div class="hero-tags">
-          <span>✅ Authenticated pieces</span>
-          <span>✅ Limited drops</span>
-          <span>✅ Trusted reselling</span>
+        <div class="hero-card">
+          <h2>Stay Ahead of the Drop</h2>
+          <p>Follow NorthPeak Supply on Instagram and TikTok for first access to new heat.</p>
+          <a href="https://instagram.com/Northpeaksupply" target="_blank" class="btn btn-primary btn-full">Follow on Instagram</a>
+          <a href="https://www.tiktok.com/@Northpeaksupply" target="_blank" class="btn btn-outline btn-full hero-secondary">Follow on TikTok</a>
         </div>
       </div>
+    </section>
 
-      <div class="hero-card">
-        <h2>Join the NorthPeak List</h2>
-        <p>Get early access to new drops, restocks, and exclusive deals.</p>
-        <form class="hero-form">
-          <input type="email" placeholder="Enter your email" required>
-          <button type="submit" class="btn btn-primary btn-full">Get Early Access</button>
-          <small>No spam. Just heat and deals.</small>
+    <section id="drops" class="drops">
+      <div class="container">
+        <h2>Latest Drop</h2>
+        <p class="section-subtitle">Live now – first come, first served.</p>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-tag">Sneakers</div>
+            <img src="aj4-winter-loyalblue-1.jpg" alt="Air Jordan 4 Retro Winter Loyal Blue" class="product-image" />
+            <h3>Air Jordan 4 Retro Winter “Loyal Blue”</h3>
+            <p class="product-meta">Size 9 · Winterized nubuck upper · Fleece‑lined interior</p>
+            <p class="product-desc">
+              Built for cold weather, this Air Jordan 4 Winter pairs deep Loyal Blue suede with a warm red fleece liner, black detailing, and a durable herringbone outsole – perfect for Toronto winters.
+            </p>
+            <p class="product-price">$450 <span>CAD</span></p>
+
+            <div class="product-actions">
+              <a class="btn btn-primary btn-full" target="_blank" href="https://www.paypal.me/northpeaksupply/450">
+                Pay with PayPal – $450 CAD
+              </a>
+              <button class="btn btn-outline btn-full" type="button" onclick="openIGForProduct()">
+                DM to Reserve & Pay by e‑Transfer
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="payments" class="payments">
+      <div class="container">
+        <h2>Payment Options</h2>
+        <div class="payments-grid">
+          <div class="payments-card">
+            <h3>PayPal</h3>
+            <p>Use our PayPal.Me link to pay with your PayPal balance or any major card.</p>
+            <p class="mono">https://www.paypal.me/northpeaksupply</p>
+            <ul>
+              <li>Secure checkout</li>
+              <li>Supports most cards</li>
+              <li>Easy for out‑of‑town buyers</li>
+            </ul>
+          </div>
+          <div class="payments-card">
+            <h3>e‑Transfer (Toronto)</h3>
+            <p>For local buyers, Interac e‑Transfer is the preferred method.</p>
+            <p class="mono">Northpeaksupply@outlook.com</p>
+            <ul>
+              <li>Include your name, item and size in the message</li>
+              <li>DM proof of payment to <strong>@Northpeaksupply</strong> on Instagram</li>
+              <li>We’ll confirm and schedule pick‑up or shipping</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact-inner">
+        <div>
+          <h2>Contact & Collabs</h2>
+          <p>Want to bulk buy, consign pairs, or collab on a drop? Reach out and we’ll get back to you within 24 hours.</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:Northpeaksupply@outlook.com">Northpeaksupply@outlook.com</a></li>
+            <li><strong>Instagram:</strong> <a href="https://instagram.com/Northpeaksupply" target="_blank">@Northpeaksupply</a></li>
+            <li><strong>TikTok:</strong> <a href="https://www.tiktok.com/@Northpeaksupply" target="_blank">@Northpeaksupply</a></li>
+            <li><strong>Location:</strong> Toronto, ON</li>
+          </ul>
+        </div>
+        <form class="contact-form" onsubmit="return false;">
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="email" id="email" placeholder="Your email" required />
+          <textarea id="message" rows="4" placeholder="What are you looking for? (item, size, budget)" required></textarea>
+          <button class="btn btn-primary btn-full" type="button" onclick="openIGFromForm()">Send as IG DM</button>
+          <p class="form-note">This button will open Instagram – paste your details into a DM to @Northpeaksupply.</p>
         </form>
       </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="about">
-    <div class="container about-inner">
-      <div class="about-text">
-        <h2>About NorthPeak Supply</h2>
-        <p>
-          Started in Toronto, NorthPeak Supply was built to help everyday people
-          look fresh without paying full retail. We source legit, in-demand clothing,
-          sneakers, and accessories from trusted channels — then pass the savings on to you.
-        </p>
-        <p>
-          Whether you’re after everyday basics, limited sneakers, or cozy seasonal fits,
-          NorthPeak Supply puts customers first with clear communication, secure pickup
-          locations, and fast delivery options.
-        </p>
-      </div>
-
-      <div class="about-stats">
-        <div class="stat-card">
-          <h3>1000+</h3>
-          <p>Items sourced & resold</p>
-        </div>
-        <div class="stat-card">
-          <h3>4.9★</h3>
-          <p>Average customer rating</p>
-        </div>
-        <div class="stat-card">
-          <h3>100%</h3>
-          <p>Authenticity guaranteed</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS -->
-  <section id="how" class="how">
-    <div class="container">
-      <h2>How It Works</h2>
-      <div class="steps">
-        <div class="step">
-          <span class="step-number">1</span>
-          <h3>We Source</h3>
-          <p>
-            We hunt for deals on brand-name clothing, sneakers, and accessories
-            through trusted retail, outlet, and online channels.
-          </p>
-        </div>
-        <div class="step">
-          <span class="step-number">2</span>
-          <h3>We Authenticate</h3>
-          <p>
-            Every product is checked for quality and authenticity so you can buy
-            with confidence.
-          </p>
-        </div>
-        <div class="step">
-          <span class="step-number">3</span>
-          <h3>You Save</h3>
-          <p>
-            Follow our drops, claim your pieces, and choose delivery or secure
-            local pickup — no retail markup.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LATEST DROPS -->
-  <section id="drops" class="drops">
-    <div class="container">
-      <h2>Latest Drops</h2>
-      <p class="section-subtitle">
-        Here’s a sample layout. You can swap in real products, prices, and links
-        to your marketplace (Instagram, Depop, eBay, Amazon, etc.).
-      </p>
-
-      <div class="drop-grid">
-        <article class="drop-card">
-          <div class="drop-tag">Sneakers</div>
-          <h3>Nike Air Max 97 “Triple White”</h3>
-          <p>Size run: 7–11 | Condition: New</p>
-          <p class="price">$220 CAD <span class="price-compare">$280 retail</span></p>
-          <a href="#" class="btn btn-small">Claim this pair</a>
-        </article>
-
-        <article class="drop-card">
-          <div class="drop-tag">Streetwear</div>
-          <h3>NorthPeak Essential Heavyweight Hoodie</h3>
-          <p>Colors: Black, Forest, Sand | Sizes: S–XXL</p>
-          <p class="price">$75 CAD <span class="price-compare">$95+ comparable</span></p>
-          <a href="#" class="btn btn-small">Shop hoodie</a>
-        </article>
-
-        <article class="drop-card">
-          <div class="drop-tag">Bundles</div>
-          <h3>Everyday Fit Bundle</h3>
-          <p>2 tees + 1 hoodie + 1 cap – curated by NorthPeak.</p>
-          <p class="price">$140 CAD <span class="price-compare">$210 value</span></p>
-          <a href="#" class="btn btn-small">View bundle</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="testimonials">
-    <div class="container">
-      <h2>What Our Customers Say</h2>
-      <div class="testimonial-grid">
-        <div class="testimonial-card">
-          <p>“Fast pickup, great communication, and the sneakers were 100% legit.
-          NorthPeak is my go-to plug now.”</p>
-          <span>– A., Toronto</span>
-        </div>
-        <div class="testimonial-card">
-          <p>“Got a full outfit for less than I would’ve paid for just the hoodie
-          in-store. Can’t beat these deals.”</p>
-          <span>– M., Scarborough</span>
-        </div>
-        <div class="testimonial-card">
-          <p>“Love how transparent they are with pricing and condition photos.
-          Everything arrived exactly as described.”</p>
-          <span>– J., Mississauga</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
-    <div class="container contact-inner">
-      <div class="contact-text">
-        <h2>Contact & Collabs</h2>
-        <p>
-          Want to bulk buy, collab on a drop, or feature NorthPeak Supply in your store?
-          Reach out and we’ll get back to you within 24 hours.
-        </p>
-        <ul class="contact-list">
-          <li><strong>Email:</strong> info@northpeaksupply.com</li>
-          <li><strong>Instagram:</strong> @northpeaksupply</li>
-          <li><strong>Location:</strong> Toronto, ON</li>
-        </ul>
-      </div>
-
-      <form class="contact-form">
-        <div class="form-row">
-          <input type="text" placeholder="Your name" required>
-        </div>
-        <div class="form-row">
-          <input type="email" placeholder="Your email" required>
-        </div>
-        <div class="form-row">
-          <textarea rows="4" placeholder="Tell us what you're looking for..." required></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-      </form>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>© <span id="year"></span> NorthPeak Supply. All Rights Reserved.</p>
-      <p class="footer-sub">Your trusted source for quality products, fast delivery, and reliable service.</p>
+      <p class="footer-links">
+        <a href="https://instagram.com/Northpeaksupply" target="_blank">Instagram</a> ·
+        <a href="https://www.tiktok.com/@Northpeaksupply" target="_blank">TikTok</a> ·
+        <a href="mailto:Northpeaksupply@outlook.com">Email</a>
+      </p>
     </div>
   </footer>
 

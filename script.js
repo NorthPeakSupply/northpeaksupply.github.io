@@ -1,43 +1,49 @@
-// Mobile nav
-const navToggle = document.querySelector('.nav-toggle');
-const navLinks = document.querySelector('.nav-links');
+// Mobile nav toggle
+const navToggle = document.querySelector(".nav-toggle");
+const navLinks = document.querySelector(".nav-links");
 
-if (navToggle && navLinks) {
-  navToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('open');
+if (navToggle) {
+  navToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("nav-open");
   });
 }
 
-// Year in footer
-const yearSpan = document.getElementById('year');
+// Set current year in footer
+const yearSpan = document.getElementById("year");
 if (yearSpan) {
   yearSpan.textContent = new Date().getFullYear();
 }
 
-// Helpers to open Instagram with pre-filled text (user pastes it)
-function openInstagramWithMessage(message) {
-  const igUrl = 'https://instagram.com/Northpeaksupply';
-  // Try to copy text, then open IG
+// Helper: open Instagram and copy text to clipboard if possible
+function openInstagramWithText(text) {
+  const profileUrl = "https://instagram.com/Northpeaksupply";
+
   if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(message).finally(() => {
-      alert('Your message was copied. When Instagram opens, paste it into a DM to @Northpeaksupply.');
-      window.open(igUrl, '_blank');
+    navigator.clipboard.writeText(text).then(() => {
+      alert("Your message has been copied. When Instagram opens, paste it into a DM to @Northpeaksupply.");
+      window.open(profileUrl, "_blank");
+    }).catch(() => {
+      window.open(profileUrl, "_blank");
     });
   } else {
-    window.open(igUrl, '_blank');
+    window.open(profileUrl, "_blank");
   }
 }
 
-function openIGForProduct() {
-  const msg = 'Hi NorthPeak Supply – I want to reserve the Air Jordan 4 Retro Winter “Loyal Blue” in size 9 for $450 CAD. Is it still available?';
-  openInstagramWithMessage(msg);
+function sendToInstagramFromForm() {
+  const nameEl = document.querySelector('.contact-form input[placeholder="Your name"]');
+  const emailEl = document.querySelector('.contact-form input[placeholder="Your email"]');
+  const msgEl = document.querySelector('.contact-form textarea');
+
+  const name = nameEl ? nameEl.value.trim() : "";
+  const email = emailEl ? emailEl.value.trim() : "";
+  const message = msgEl ? msgEl.value.trim() : "";
+
+  const finalText = `New NorthPeak inquiry:\nName: ${name}\nEmail: ${email}\nMessage: ${message}`;
+  openInstagramWithText(finalText);
 }
 
-function openIGFromForm() {
-  const name = document.getElementById('name')?.value || '';
-  const email = document.getElementById('email')?.value || '';
-  const message = document.getElementById('message')?.value || '';
-
-  const combined = `New inquiry for NorthPeak Supply:\nName: ${name}\nEmail: ${email}\nMessage: ${message}`;
-  openInstagramWithMessage(combined);
+function sendToInstagramFromProduct(itemName, price) {
+  const finalText = `NorthPeak product interest:\nItem: ${itemName}\nPrice: ${price}\nCustomer: (add your name here)`;
+  openInstagramWithText(finalText);
 }
